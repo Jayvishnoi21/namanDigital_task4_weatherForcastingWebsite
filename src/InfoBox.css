@@ -1,0 +1,59 @@
+.InfoBox {
+    text-align: center;
+}
+
+.cardContainer {
+    display: flex;
+    justify-content: center;
+}
+/* InfoBox.css */
+.InfoBox {
+  margin-top: 30px;
+}
+
+.cardContainer {
+  display: inline-block;
+  animation: popUp 1.5s ease;
+}
+
+@keyframes popUp {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.MuiCard-root {
+  border-radius: 20px !important;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  background: rgba(255,255,255,0.8) !important;
+  backdrop-filter: blur(10px);
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.MuiTypography-h5 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #333;
+  font-weight: bold;
+}
+
+.MuiTypography-body2 {
+  text-align: left;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+.MuiCardMedia-root {
+  transition: all 0.5s ease;
+}
+
+.MuiCard-root:hover .MuiCardMedia-root {
+  transform: scale(1.1);
+}
